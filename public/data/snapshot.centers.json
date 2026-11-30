@@ -216,14 +216,6 @@
     "phone": "(604) 297-4535"
   },
   {
-    "id": 3,
-    "name": "Lakeview Elementary School",
-    "lat": 49.2304,
-    "lng": -122.9449,
-    "address": "7777 Mayfield St, Burnaby",
-    "phone": "(604) 297-4831"
-  },
-  {
     "id": 4,
     "name": "Lochdale Community School",
     "lat": 49.2727,
@@ -334,6 +326,10 @@
     "lng": -122.9032,
     "address": "2740 Beaverbrook Cres, Burnaby",
     "phone": "(604) 297-4831"
+  },
+  {
+    "id": 171,
+    "name": "Stoney Creek Park"
   },
   {
     "id": 172,

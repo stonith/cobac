@@ -430,6 +430,11 @@
     "centerId": 50
   },
   {
+    "id": 365,
+    "name": "ECC 25m Pool Lane 2",
+    "centerId": 50
+  },
+  {
     "id": 364,
     "name": "ECC 25m Pool Lane 4",
     "centerId": 50
@@ -800,6 +805,11 @@
     "centerId": 110
   },
   {
+    "id": 1097,
+    "name": "SCH Capitol Hill Gym",
+    "centerId": 145
+  },
+  {
     "id": 1064,
     "name": "SCH Capitol Hill Staff Room",
     "centerId": 145
@@ -845,11 +855,6 @@
     "centerId": 127
   },
   {
-    "id": 1160,
-    "name": "SCH Lakeview Library",
-    "centerId": 3
-  },
-  {
     "id": 1306,
     "name": "SCH Lochdale Staff Room",
     "centerId": 4
@@ -857,11 +862,6 @@
   {
     "id": 1147,
     "name": "SCH Marlborough East Gym",
-    "centerId": 27
-  },
-  {
-    "id": 1321,
-    "name": "SCH Marlborough East Staff Room",
     "centerId": 27
   },
   {
@@ -873,11 +873,6 @@
     "id": 1156,
     "name": "SCH Maywood Staff Room",
     "centerId": 6
-  },
-  {
-    "id": 1341,
-    "name": "SCH Montecito Gym",
-    "centerId": 30
   },
   {
     "id": 1163,
@@ -950,19 +945,9 @@
     "centerId": 138
   },
   {
-    "id": 1461,
-    "name": "SCH Westridge Gym",
-    "centerId": 140
-  },
-  {
     "id": 1465,
     "name": "SCH Westridge Staff Room",
     "centerId": 140
-  },
-  {
-    "id": 1104,
-    "name": "SCH Windsor Gym",
-    "centerId": 142
   },
   {
     "id": 1470,
