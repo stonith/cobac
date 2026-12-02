@@ -200,6 +200,14 @@
     "phone": "(604) 297-4529"
   },
   {
+    "id": 123,
+    "name": "Gilmore Community School",
+    "lat": 49.2844,
+    "lng": -123.0136,
+    "address": "50 Gilmore Ave, Burnaby",
+    "phone": "(604) 297-4831"
+  },
+  {
     "id": 127,
     "name": "Gilpin Elementary School",
     "lat": 49.2432,
@@ -214,14 +222,6 @@
     "lng": -122.974,
     "address": "6159 Curtis St, Burnaby",
     "phone": "(604) 297-4535"
-  },
-  {
-    "id": 4,
-    "name": "Lochdale Community School",
-    "lat": 49.2727,
-    "lng": -122.961,
-    "address": "6990 Aubrey St, Burnaby",
-    "phone": "(604) 297-4831"
   },
   {
     "id": 27,

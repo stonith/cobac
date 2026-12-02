@@ -260,11 +260,6 @@
     "centerId": 185
   },
   {
-    "id": 1916,
-    "name": "CAM Meeting Room Small",
-    "centerId": 185
-  },
-  {
     "id": 1917,
     "name": "CAM Multi-purpose Room",
     "centerId": 185
@@ -327,11 +322,6 @@
   {
     "id": 338,
     "name": "CSC Cardio &amp; Functional Training Studio",
-    "centerId": 41
-  },
-  {
-    "id": 1553,
-    "name": "CSC Conference Room",
     "centerId": 41
   },
   {
@@ -835,6 +825,11 @@
     "centerId": 154
   },
   {
+    "id": 1102,
+    "name": "SCH Douglas Road Room A",
+    "centerId": 155
+  },
+  {
     "id": 1087,
     "name": "SCH Douglas Road Room B",
     "centerId": 155
@@ -850,14 +845,14 @@
     "centerId": 121
   },
   {
+    "id": 1075,
+    "name": "SCH Gilmore Gym",
+    "centerId": 123
+  },
+  {
     "id": 1139,
     "name": "SCH Gilpin Staff Room",
     "centerId": 127
-  },
-  {
-    "id": 1306,
-    "name": "SCH Lochdale Staff Room",
-    "centerId": 4
   },
   {
     "id": 1147,
