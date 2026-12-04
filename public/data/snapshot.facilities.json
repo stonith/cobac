@@ -775,6 +775,11 @@
     "centerId": 158
   },
   {
+    "id": 928,
+    "name": "SCH Armstrong Gym",
+    "centerId": 46
+  },
+  {
     "id": 905,
     "name": "SCH Armstrong Staff Room",
     "centerId": 46
@@ -790,9 +795,29 @@
     "centerId": 47
   },
   {
+    "id": 965,
+    "name": "SCH Brantford Gym",
+    "centerId": 70
+  },
+  {
+    "id": 998,
+    "name": "SCH Brantford Room A",
+    "centerId": 70
+  },
+  {
     "id": 1080,
     "name": "SCH Buckingham Staff Room",
     "centerId": 110
+  },
+  {
+    "id": 990,
+    "name": "SCH Cameron Gym",
+    "centerId": 143
+  },
+  {
+    "id": 1054,
+    "name": "SCH Cameron Staff Room",
+    "centerId": 143
   },
   {
     "id": 1097,
@@ -803,11 +828,6 @@
     "id": 1064,
     "name": "SCH Capitol Hill Staff Room",
     "centerId": 145
-  },
-  {
-    "id": 1060,
-    "name": "SCH Cascade Heights Room B",
-    "centerId": 151
   },
   {
     "id": 1030,
@@ -845,14 +865,39 @@
     "centerId": 121
   },
   {
+    "id": 1098,
+    "name": "SCH Forest Grove Committee Room B",
+    "centerId": 121
+  },
+  {
+    "id": 1068,
+    "name": "SCH Forest Grove Gym",
+    "centerId": 121
+  },
+  {
+    "id": 1072,
+    "name": "SCH Forest Grove Staff Room",
+    "centerId": 121
+  },
+  {
     "id": 1075,
     "name": "SCH Gilmore Gym",
     "centerId": 123
   },
   {
+    "id": 1301,
+    "name": "SCH Gilpin Gym",
+    "centerId": 127
+  },
+  {
     "id": 1139,
     "name": "SCH Gilpin Staff Room",
     "centerId": 127
+  },
+  {
+    "id": 917,
+    "name": "SCH Lakeview Staff Room",
+    "centerId": 3
   },
   {
     "id": 1147,
@@ -870,6 +915,11 @@
     "centerId": 6
   },
   {
+    "id": 1341,
+    "name": "SCH Montecito Gym",
+    "centerId": 30
+  },
+  {
     "id": 1163,
     "name": "SCH Montecito Staff Room",
     "centerId": 30
@@ -878,6 +928,11 @@
     "id": 1320,
     "name": "SCH Nelson Staff Room",
     "centerId": 31
+  },
+  {
+    "id": 1396,
+    "name": "SCH Seaforth Staff Room",
+    "centerId": 148
   },
   {
     "id": 1382,
@@ -895,8 +950,23 @@
     "centerId": 162
   },
   {
+    "id": 1369,
+    "name": "SCH Sperling Staff Room",
+    "centerId": 162
+  },
+  {
     "id": 1034,
     "name": "SCH Stoney Creek Community Room",
+    "centerId": 170
+  },
+  {
+    "id": 1414,
+    "name": "SCH Stoney Creek Gym",
+    "centerId": 170
+  },
+  {
+    "id": 1417,
+    "name": "SCH Stoney Creek Library",
     "centerId": 170
   },
   {
@@ -905,13 +975,13 @@
     "centerId": 172
   },
   {
-    "id": 1462,
-    "name": "SCH Suncrest Staff Room",
-    "centerId": 175
-  },
-  {
     "id": 1394,
     "name": "SCH Taylor Park Gym",
+    "centerId": 135
+  },
+  {
+    "id": 1447,
+    "name": "SCH Taylor Park Staff Room",
     "centerId": 135
   },
   {
@@ -933,6 +1003,11 @@
     "id": 1467,
     "name": "SCH University Highlands Preschool Room",
     "centerId": 138
+  },
+  {
+    "id": 1461,
+    "name": "SCH Westridge Gym",
+    "centerId": 140
   },
   {
     "id": 1465,

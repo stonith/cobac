@@ -44,6 +44,14 @@
     "phone": "(604) 297-4597"
   },
   {
+    "id": 70,
+    "name": "Brantford Elementary School",
+    "lat": 49.2244,
+    "lng": -122.9666,
+    "address": "6512 Brantford Ave, Burnaby",
+    "phone": "(604) 297-4831"
+  },
+  {
     "id": 106,
     "name": "Brunette River Conservation Area"
   },
@@ -86,6 +94,14 @@
     "lng": -122.9669,
     "address": "6501 Deer Lake Ave, Burnaby",
     "phone": "(604) 297-4565"
+  },
+  {
+    "id": 143,
+    "name": "Cameron Elementary School",
+    "lat": 49.2519,
+    "lng": -122.8997,
+    "address": "9540 Erickson Dr, Burnaby",
+    "phone": "(604) 297-4529"
   },
   {
     "id": 145,
@@ -224,6 +240,14 @@
     "phone": "(604) 297-4535"
   },
   {
+    "id": 3,
+    "name": "Lakeview Elementary School",
+    "lat": 49.2304,
+    "lng": -122.9449,
+    "address": "7777 Mayfield St, Burnaby",
+    "phone": "(604) 297-4831"
+  },
+  {
     "id": 27,
     "name": "Marlborough Elementary School East",
     "lat": 49.2289,
@@ -278,6 +302,14 @@
     "lng": -122.950023,
     "address": "7789 18th Street, Burnaby",
     "phone": "604-421-3200"
+  },
+  {
+    "id": 148,
+    "name": "Seaforth Elementary School",
+    "lat": 49.2508,
+    "lng": -122.914,
+    "address": "7881 Government St, Burnaby",
+    "phone": "(604) 297-4529"
   },
   {
     "id": 150,
@@ -338,14 +370,6 @@
     "lng": -123.0031,
     "address": "200 Willingdon Ave, Burnaby",
     "phone": "(604) 268-1369"
-  },
-  {
-    "id": 175,
-    "name": "Suncrest Elementary School",
-    "lat": 49.2154,
-    "lng": -123.0174,
-    "address": "3883 Rumble St, Burnaby",
-    "phone": "(604) 297-4572"
   },
   {
     "id": 135,
