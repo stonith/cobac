@@ -830,13 +830,18 @@
     "centerId": 145
   },
   {
+    "id": 1081,
+    "name": "SCH Cascade Heights Room A",
+    "centerId": 151
+  },
+  {
     "id": 1030,
     "name": "SCH Cascade Heights Staff Room",
     "centerId": 151
   },
   {
-    "id": 1085,
-    "name": "SCH Chaffey-Burke Gym",
+    "id": 1134,
+    "name": "SCH Chaffey-Burke Staff Room",
     "centerId": 152
   },
   {
@@ -900,9 +905,9 @@
     "centerId": 3
   },
   {
-    "id": 1147,
-    "name": "SCH Marlborough East Gym",
-    "centerId": 27
+    "id": 1290,
+    "name": "SCH Marlborough West Library",
+    "centerId": 28
   },
   {
     "id": 1334,
@@ -925,9 +930,19 @@
     "centerId": 30
   },
   {
+    "id": 1352,
+    "name": "SCH Nelson Library",
+    "centerId": 31
+  },
+  {
     "id": 1320,
     "name": "SCH Nelson Staff Room",
     "centerId": 31
+  },
+  {
+    "id": 1385,
+    "name": "SCH Rosser Staff Room",
+    "centerId": 146
   },
   {
     "id": 1396,
@@ -1013,16 +1028,6 @@
     "id": 1465,
     "name": "SCH Westridge Staff Room",
     "centerId": 140
-  },
-  {
-    "id": 1470,
-    "name": "SCH Windsor Library",
-    "centerId": 142
-  },
-  {
-    "id": 1485,
-    "name": "SCH Windsor Staff Room",
-    "centerId": 142
   },
   {
     "id": 1473,

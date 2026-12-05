@@ -248,8 +248,8 @@
     "phone": "(604) 297-4831"
   },
   {
-    "id": 27,
-    "name": "Marlborough Elementary School East",
+    "id": 28,
+    "name": "Marlborough Elementary School West",
     "lat": 49.2289,
     "lng": -122.9911,
     "address": "6060 Marlborough Ave, Burnaby",
@@ -302,6 +302,14 @@
     "lng": -122.950023,
     "address": "7789 18th Street, Burnaby",
     "phone": "604-421-3200"
+  },
+  {
+    "id": 146,
+    "name": "Rosser Elementary School",
+    "lat": 49.2835,
+    "lng": -123.0068,
+    "address": "4375 Pandora St, Burnaby",
+    "phone": "(604) 297-4831"
   },
   {
     "id": 148,
@@ -430,13 +438,5 @@
     "lng": -123.013,
     "address": "1491 Carleton Ave, Burnaby",
     "phone": "(604) 297-4526"
-  },
-  {
-    "id": 142,
-    "name": "Windsor Elementary School",
-    "lat": 49.2219,
-    "lng": -122.9916,
-    "address": "61661 Imperial St, Burnaby",
-    "phone": "(604) 297-4572"
   }
 ]
