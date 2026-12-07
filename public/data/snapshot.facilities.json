@@ -170,6 +170,11 @@
     "centerId": 63
   },
   {
+    "id": 148,
+    "name": "BON South Burnaby Metro Club",
+    "centerId": 63
+  },
+  {
     "id": 1188,
     "name": "BON Squash Court 1",
     "centerId": 63
@@ -573,6 +578,11 @@
     "id": 406,
     "name": "KEN Ice",
     "centerId": 147
+  },
+  {
+    "id": 559,
+    "name": "PK Confederation Sohen Gill Sport Box",
+    "centerId": 100
   },
   {
     "id": 637,
@@ -1002,6 +1012,11 @@
   {
     "id": 1086,
     "name": "SCH University Highlands Gym",
+    "centerId": 138
+  },
+  {
+    "id": 1468,
+    "name": "SCH University Highlands Lobby",
     "centerId": 138
   },
   {
