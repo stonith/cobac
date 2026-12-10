@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-08T21:50:22.482Z",
+  "generatedAt": "2026-12-10T00:42:47.758Z",
   "period": {
     "start": "2026-12-07",
     "end": "2027-03-22"
   },
   "counts": {
     "calendars": 47,
-    "centers": 58,
-    "activities": 8871,
-    "occurrences": 31753,
-    "enriched": 8871
+    "centers": 57,
+    "activities": 10500,
+    "occurrences": 33417,
+    "enriched": 10500
   }
 }

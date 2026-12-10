@@ -30,11 +30,6 @@
     "centerId": 126
   },
   {
-    "id": 2397,
-    "name": "BGC Stalls 1-4",
-    "centerId": 126
-  },
-  {
     "id": 2396,
     "name": "BGC Stalls 1-6",
     "centerId": 126
@@ -850,11 +845,6 @@
     "centerId": 155
   },
   {
-    "id": 1087,
-    "name": "SCH Douglas Road Room B",
-    "centerId": 155
-  },
-  {
     "id": 1111,
     "name": "SCH Douglas Road Staff Room",
     "centerId": 155
@@ -903,16 +893,6 @@
     "id": 1290,
     "name": "SCH Marlborough West Library",
     "centerId": 28
-  },
-  {
-    "id": 1334,
-    "name": "SCH Maywood Gym",
-    "centerId": 6
-  },
-  {
-    "id": 1156,
-    "name": "SCH Maywood Staff Room",
-    "centerId": 6
   },
   {
     "id": 1341,
