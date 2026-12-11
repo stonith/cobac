@@ -690,11 +690,6 @@
     "centerId": 158
   },
   {
-    "id": 726,
-    "name": "SCA Studio 103",
-    "centerId": 158
-  },
-  {
     "id": 1288,
     "name": "SCA Studio 104",
     "centerId": 158
@@ -825,14 +820,19 @@
     "centerId": 151
   },
   {
-    "id": 1030,
-    "name": "SCH Cascade Heights Staff Room",
-    "centerId": 151
-  },
-  {
     "id": 1134,
     "name": "SCH Chaffey-Burke Staff Room",
     "centerId": 152
+  },
+  {
+    "id": 1036,
+    "name": "SCH Clinton Gym",
+    "centerId": 153
+  },
+  {
+    "id": 1100,
+    "name": "SCH Clinton Staff Room",
+    "centerId": 153
   },
   {
     "id": 1103,
@@ -885,9 +885,29 @@
     "centerId": 127
   },
   {
+    "id": 1135,
+    "name": "SCH Inman Gym",
+    "centerId": 134
+  },
+  {
+    "id": 1099,
+    "name": "SCH Inman Staff Room",
+    "centerId": 134
+  },
+  {
     "id": 917,
     "name": "SCH Lakeview Staff Room",
     "centerId": 3
+  },
+  {
+    "id": 1147,
+    "name": "SCH Marlborough East Gym",
+    "centerId": 27
+  },
+  {
+    "id": 1321,
+    "name": "SCH Marlborough East Staff Room",
+    "centerId": 27
   },
   {
     "id": 1290,
@@ -963,6 +983,16 @@
     "id": 1439,
     "name": "SCH Stride Avenue Portable",
     "centerId": 172
+  },
+  {
+    "id": 1065,
+    "name": "SCH Suncrest Gym",
+    "centerId": 175
+  },
+  {
+    "id": 1462,
+    "name": "SCH Suncrest Staff Room",
+    "centerId": 175
   },
   {
     "id": 1394,
