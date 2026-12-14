@@ -454,5 +454,13 @@
     "lng": -123.013,
     "address": "1491 Carleton Ave, Burnaby",
     "phone": "(604) 297-4526"
+  },
+  {
+    "id": 142,
+    "name": "Windsor Elementary School",
+    "lat": 49.2219,
+    "lng": -122.9916,
+    "address": "61661 Imperial St, Burnaby",
+    "phone": "(604) 297-4572"
   }
 ]

@@ -1030,6 +1030,21 @@
     "centerId": 140
   },
   {
+    "id": 1104,
+    "name": "SCH Windsor Gym",
+    "centerId": 142
+  },
+  {
+    "id": 1470,
+    "name": "SCH Windsor Library",
+    "centerId": 142
+  },
+  {
+    "id": 1485,
+    "name": "SCH Windsor Staff Room",
+    "centerId": 142
+  },
+  {
     "id": 1473,
     "name": "SCY Lounge",
     "centerId": 160
