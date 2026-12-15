@@ -155,11 +155,6 @@
     "centerId": 63
   },
   {
-    "id": 214,
-    "name": "BON Pool Deck",
-    "centerId": 63
-  },
-  {
     "id": 148,
     "name": "BON South Burnaby Metro Club",
     "centerId": 63
@@ -818,6 +813,16 @@
     "id": 1081,
     "name": "SCH Cascade Heights Room A",
     "centerId": 151
+  },
+  {
+    "id": 1085,
+    "name": "SCH Chaffey-Burke Gym",
+    "centerId": 152
+  },
+  {
+    "id": 1091,
+    "name": "SCH Chaffey-Burke Library",
+    "centerId": 152
   },
   {
     "id": 1134,
