@@ -15,18 +15,8 @@
     "centerId": 56
   },
   {
-    "id": 2432,
-    "name": "BGC Chipping Green 1",
-    "centerId": 126
-  },
-  {
     "id": 2433,
     "name": "BGC Chipping Green 2",
-    "centerId": 126
-  },
-  {
-    "id": 2428,
-    "name": "BGC Putting Green 1",
     "centerId": 126
   },
   {
@@ -402,11 +392,6 @@
   {
     "id": 365,
     "name": "ECC 25m Pool Lane 2",
-    "centerId": 50
-  },
-  {
-    "id": 364,
-    "name": "ECC 25m Pool Lane 4",
     "centerId": 50
   },
   {
